@@ -5,7 +5,7 @@ This guide will walk you through the steps to configure Windows Task Scheduler t
 ### Steps
 
 1. Place the File:
-   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" inside it.
+   - Place the file you want to run in a specific location on your computer. For example, you can create a folder called "AutoRun" in your user directory and place a filed called "AutoRun.bat" or "AutoRun.py" inside it.
 
 2. Open Task Scheduler:
    - Press `Win + R` to open the "Run" dialog box.
