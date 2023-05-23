@@ -90,7 +90,7 @@ Before you begin, ensure the following:
 
 3. Save the file with a `.bat` extension, for example, `run_projects.bat`.
 
-### Creating a Shortcut with an Icon
+## Creating a Shortcut with an Icon
 
 This section explains how to create a shortcut with an icon for easy on-demand execution of the `.bat` file from the desktop.
 
